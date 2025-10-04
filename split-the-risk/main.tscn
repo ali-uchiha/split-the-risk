@@ -1,0 +1,45 @@
+[gd_scene load_steps=5 format=3 uid="uid://i7i7uy2wgefh"]
+
+[ext_resource type="Script" uid="uid://c4c0dqdfqpwpl" path="res://main.gd" id="1_1bvp3"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ig7tw"]
+load_path = "res://.godot/imported/WhatsApp Image 2025-10-04 at 14.46.14_3bdf6738.jpg-e3a5dc466854d97b27e339ed2d0c34a1.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0xm2m"]
+load_path = "res://.godot/imported/WhatsApp Image 2025-10-04 at 15.53.34_1a233df8.jpg-7fbf28851abc54f1248e3213f6074c6a.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_h2yge"]
+load_path = "res://.godot/imported/WhatsApp Image 2025-10-04 at 16.09.34_1ac53b67.jpg-eb63f6bff3684076db20001085b8fe32.ctex"
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_1bvp3")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(28.759998, 16.119999)
+color = Color(0, 0, 0, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(829, 331.00003)
+scale = Vector2(0.45507813, 0.43017575)
+texture = SubResource("CompressedTexture2D_ig7tw")
+
+[node name="quit" type="Button" parent="."]
+offset_left = 18.0
+offset_top = 355.0
+offset_right = 1212.0
+offset_bottom = 936.0
+scale = Vector2(0.4, 0.4)
+icon = SubResource("CompressedTexture2D_0xm2m")
+
+[node name="play" type="Button" parent="."]
+offset_left = 42.999996
+offset_top = 38.999996
+offset_right = 1257.0
+offset_bottom = 610.0
+scale = Vector2(0.40788433, 0.41013312)
+icon = SubResource("CompressedTexture2D_h2yge")
+
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="play" to="." method="_on_play_pressed"]

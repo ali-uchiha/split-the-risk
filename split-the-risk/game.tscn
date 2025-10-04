@@ -1,0 +1,68 @@
+[gd_scene load_steps=10 format=3 uid="uid://dlg3nmeairdwn"]
+
+[ext_resource type="Script" uid="uid://cl8dt47sas7x7" path="res://game.gd" id="1_80nbo"]
+[ext_resource type="Texture2D" uid="uid://0jn5lpg56kd1" path="res://assets/background 2/1.png" id="2_j5wjh"]
+[ext_resource type="Texture2D" uid="uid://d2kvp0r6oh34m" path="res://assets/background 2/2.png" id="3_vef74"]
+[ext_resource type="Texture2D" uid="uid://ds48evmhryndq" path="res://assets/background 2/3.png" id="4_hve3p"]
+[ext_resource type="Texture2D" uid="uid://d2obxef6tam37" path="res://assets/background 2/4.png" id="5_mfdv2"]
+[ext_resource type="Texture2D" uid="uid://bktdvpv1w8sd3" path="res://assets/WhatsApp Image 2025-10-04 at 17.58.55_3327e036.jpg" id="6_iotsf"]
+[ext_resource type="Texture2D" uid="uid://d1x6thpmf01sd" path="res://assets/background 2/portal-Sheet(1)(1)(1).png" id="7_lc2xo"]
+[ext_resource type="Texture2D" uid="uid://c35pdl4vw4km3" path="res://assets/background 2/0_Dark_Oracle_Idle_000(1).png" id="8_215e1"]
+[ext_resource type="Script" uid="uid://dfptxk4vf37py" path="res://character_body_2d.gd" id="8_vef74"]
+
+[node name="Node2D" type="Node2D"]
+position = Vector2(6, -4)
+scale = Vector2(3.0476937, 7.8834476)
+script = ExtResource("1_80nbo")
+metadata/_edit_horizontal_guides_ = [737.0]
+
+[node name="4" type="Sprite2D" parent="."]
+position = Vector2(190.1159, 47.860306)
+scale = Vector2(0.7, 0.297)
+texture = ExtResource("2_j5wjh")
+
+[node name="5" type="Sprite2D" parent="."]
+position = Vector2(190.1159, 47.860306)
+scale = Vector2(0.7, 0.297)
+texture = ExtResource("3_vef74")
+
+[node name="6" type="Sprite2D" parent="."]
+position = Vector2(190.1159, 47.860306)
+scale = Vector2(0.7, 0.297)
+texture = ExtResource("4_hve3p")
+
+[node name="7" type="Sprite2D" parent="."]
+position = Vector2(190.1159, 47.860306)
+scale = Vector2(0.7, 0.297)
+texture = ExtResource("5_mfdv2")
+
+[node name="WhatsAppImage20251004At17_58_553327e036" type="Sprite2D" parent="."]
+position = Vector2(218.5259, 89.30103)
+scale = Vector2(0.12064649, 0.025806889)
+texture = ExtResource("6_iotsf")
+
+[node name="WhatsAppImage20251004At17_58_553327e038" type="Sprite2D" parent="."]
+position = Vector2(369.45966, 89.17418)
+scale = Vector2(0.12064649, 0.025806889)
+texture = ExtResource("6_iotsf")
+
+[node name="WhatsAppImage20251004At17_58_553327e037" type="Sprite2D" parent="."]
+position = Vector2(64.63904, 89.681564)
+scale = Vector2(0.12064649, 0.025806889)
+texture = ExtResource("6_iotsf")
+
+[node name="PortalSheet(1)(1)(1)" type="Sprite2D" parent="."]
+position = Vector2(-5.9604645e-08, 55.1789)
+texture = ExtResource("7_lc2xo")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+position = Vector2(100, 100)
+script = ExtResource("8_vef74")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
+position = Vector2(-54.063625, -37.59076)
+scale = Vector2(0.029, 0.03)
+texture = ExtResource("8_215e1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+scale = Vector2(2.5109851, 1.7829027)
